@@ -10,5 +10,6 @@ authors = [
     { name="Anwer Sayeed" },
     { name="Tasneem Koushar" },
 ]
-readme = "../README.md"
+# Replace the file reference with this:
+readme = {text = "Algebro: High-precision engineering mathematics tools. Full documentation at github.com/KinetiCore-Labs/algebro", content-type = "text/markdown"}
 requires-python = ">=3.7"
