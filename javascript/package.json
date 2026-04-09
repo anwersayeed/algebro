@@ -1,0 +1,12 @@
+{
+  "name": "algebro",
+  "version": "0.0.1",
+  "description": "A unified suite of high-precision engineering mathematics tools.",
+  "main": "index.js",
+  "author": "Anwer Sayeed and Tasneem Koushar",
+  "contributors": [
+    "Anwer Sayeed",
+    "Tasneem Koushar"
+  ],
+  "license": "MIT"
+}
